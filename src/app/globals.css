@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Luxury Corporate Palette */
+  --color-navy: #0B1220;
+  --color-navy-light: #131D31;
+  --color-charcoal: #151A23;
+  --color-charcoal-light: #1E2532;
+  --color-gold: #C6A15B;
+  --color-gold-light: #D9BC82;
+  --color-gold-dark: #A5813E;
+  --color-surface: #FFFFFF;
+  --color-stone: #F6F6F4;
+  --color-stone-dark: #EAEAE5;
+  --color-muted: #8A8F98;
+
+  /* Typography */
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #0B1220;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: rgba(198, 161, 91, 0.25);
+    color: #0B1220;
+  }
+}
+
+/* Refined focus ring */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #C6A15B;
+  outline-offset: 2px;
+}
